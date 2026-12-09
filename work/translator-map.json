@@ -1,0 +1,2226 @@
+[
+ {
+  "id": "p0001-0003",
+  "start": 1,
+  "end": 3,
+  "section": "封面与目录",
+  "words": 1544,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0004-0004",
+  "start": 4,
+  "end": 4,
+  "section": "封面与目录",
+  "words": 1969,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0005-0008",
+  "start": 5,
+  "end": 8,
+  "section": "封面与目录",
+  "words": 2432,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0009-0010",
+  "start": 9,
+  "end": 10,
+  "section": "前言",
+  "words": 837,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0011-0014",
+  "start": 11,
+  "end": 14,
+  "section": "ORCA 7.0 新特性",
+  "words": 1030,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0015-0018",
+  "start": 15,
+  "end": 18,
+  "section": "如何引用 ORCA",
+  "words": 882,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0019-0020",
+  "start": 19,
+  "end": 20,
+  "section": "手册使用说明",
+  "words": 413,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0021-0027",
+  "start": 21,
+  "end": 27,
+  "section": "快速入门",
+  "words": 2997,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0028-0031",
+  "start": 28,
+  "end": 31,
+  "section": "快速入门",
+  "words": 2525,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0032-0036",
+  "start": 32,
+  "end": 36,
+  "section": "快速入门",
+  "words": 2558,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0037-0040",
+  "start": 37,
+  "end": 40,
+  "section": "快速入门",
+  "words": 2465,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0041-0047",
+  "start": 41,
+  "end": 47,
+  "section": "基础设置",
+  "words": 2620,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0048-0054",
+  "start": 48,
+  "end": 54,
+  "section": "基础设置",
+  "words": 2816,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0055-0061",
+  "start": 55,
+  "end": 61,
+  "section": "基础设置",
+  "words": 2798,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0062-0068",
+  "start": 62,
+  "end": 68,
+  "section": "基础设置",
+  "words": 2922,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0069-0076",
+  "start": 69,
+  "end": 76,
+  "section": "基础设置",
+  "words": 2783,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0077-0082",
+  "start": 77,
+  "end": 82,
+  "section": "基础设置",
+  "words": 2724,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0083-0090",
+  "start": 83,
+  "end": 90,
+  "section": "基础设置",
+  "words": 2926,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0091-0097",
+  "start": 91,
+  "end": 97,
+  "section": "基础设置",
+  "words": 2655,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0098-0103",
+  "start": 98,
+  "end": 103,
+  "section": "基础设置",
+  "words": 2658,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0104-0110",
+  "start": 104,
+  "end": 110,
+  "section": "基础设置",
+  "words": 2668,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0111-0117",
+  "start": 111,
+  "end": 117,
+  "section": "基础设置",
+  "words": 2727,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0118-0123",
+  "start": 118,
+  "end": 123,
+  "section": "基础设置",
+  "words": 2521,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0124-0128",
+  "start": 124,
+  "end": 128,
+  "section": "基础设置",
+  "words": 2455,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0129-0133",
+  "start": 129,
+  "end": 133,
+  "section": "基础设置",
+  "words": 2511,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0134-0139",
+  "start": 134,
+  "end": 139,
+  "section": "基础设置",
+  "words": 2917,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0140-0147",
+  "start": 140,
+  "end": 147,
+  "section": "基础设置",
+  "words": 2969,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0148-0153",
+  "start": 148,
+  "end": 153,
+  "section": "基础设置",
+  "words": 2631,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0154-0158",
+  "start": 154,
+  "end": 158,
+  "section": "基础设置",
+  "words": 2553,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0159-0164",
+  "start": 159,
+  "end": 164,
+  "section": "基础设置",
+  "words": 2879,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0165-0171",
+  "start": 165,
+  "end": 171,
+  "section": "基础设置",
+  "words": 2800,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0172-0175",
+  "start": 172,
+  "end": 175,
+  "section": "基础设置",
+  "words": 2681,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0176-0181",
+  "start": 176,
+  "end": 181,
+  "section": "基础设置",
+  "words": 2590,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0182-0187",
+  "start": 182,
+  "end": 187,
+  "section": "基础设置",
+  "words": 2559,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0188-0193",
+  "start": 188,
+  "end": 193,
+  "section": "基础设置",
+  "words": 2939,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0194-0201",
+  "start": 194,
+  "end": 201,
+  "section": "基础设置",
+  "words": 2908,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0202-0209",
+  "start": 202,
+  "end": 209,
+  "section": "基础设置",
+  "words": 2664,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0210-0216",
+  "start": 210,
+  "end": 216,
+  "section": "基础设置",
+  "words": 2705,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0217-0223",
+  "start": 217,
+  "end": 223,
+  "section": "基础设置",
+  "words": 2747,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0224-0230",
+  "start": 224,
+  "end": 230,
+  "section": "基础设置",
+  "words": 2410,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0231-0235",
+  "start": 231,
+  "end": 235,
+  "section": "基础设置",
+  "words": 2698,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0236-0243",
+  "start": 236,
+  "end": 243,
+  "section": "基础设置",
+  "words": 2925,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0244-0248",
+  "start": 244,
+  "end": 248,
+  "section": "基础设置",
+  "words": 2795,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0249-0253",
+  "start": 249,
+  "end": 253,
+  "section": "基础设置",
+  "words": 2904,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0254-0261",
+  "start": 254,
+  "end": 261,
+  "section": "基础设置",
+  "words": 2047,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0262-0269",
+  "start": 262,
+  "end": 269,
+  "section": "基础设置",
+  "words": 2550,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0270-0276",
+  "start": 270,
+  "end": 276,
+  "section": "基础设置",
+  "words": 2978,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0277-0281",
+  "start": 277,
+  "end": 281,
+  "section": "基础设置",
+  "words": 2716,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0282-0286",
+  "start": 282,
+  "end": 286,
+  "section": "基础设置",
+  "words": 2776,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0287-0290",
+  "start": 287,
+  "end": 290,
+  "section": "基础设置",
+  "words": 1268,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0291-0298",
+  "start": 291,
+  "end": 298,
+  "section": "模型化学方法",
+  "words": 2837,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0299-0305",
+  "start": 299,
+  "end": 305,
+  "section": "模型化学方法",
+  "words": 2964,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0306-0312",
+  "start": 306,
+  "end": 312,
+  "section": "模型化学方法",
+  "words": 2927,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0313-0320",
+  "start": 313,
+  "end": 320,
+  "section": "模型化学方法",
+  "words": 2155,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0321-0327",
+  "start": 321,
+  "end": 327,
+  "section": "模型化学方法",
+  "words": 2798,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0328-0335",
+  "start": 328,
+  "end": 335,
+  "section": "模型化学方法",
+  "words": 2997,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0336-0343",
+  "start": 336,
+  "end": 343,
+  "section": "模型化学方法",
+  "words": 2707,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0344-0351",
+  "start": 344,
+  "end": 351,
+  "section": "模型化学方法",
+  "words": 2869,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0352-0357",
+  "start": 352,
+  "end": 357,
+  "section": "模型化学方法",
+  "words": 2703,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0358-0363",
+  "start": 358,
+  "end": 363,
+  "section": "模型化学方法",
+  "words": 2932,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0364-0369",
+  "start": 364,
+  "end": 369,
+  "section": "模型化学方法",
+  "words": 2600,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0370-0374",
+  "start": 370,
+  "end": 374,
+  "section": "模型化学方法",
+  "words": 2392,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0375-0379",
+  "start": 375,
+  "end": 379,
+  "section": "模型化学方法",
+  "words": 2872,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0380-0384",
+  "start": 380,
+  "end": 384,
+  "section": "模型化学方法",
+  "words": 2954,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0385-0388",
+  "start": 385,
+  "end": 388,
+  "section": "模型化学方法",
+  "words": 2499,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0389-0394",
+  "start": 389,
+  "end": 394,
+  "section": "模型化学方法",
+  "words": 2503,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0395-0398",
+  "start": 395,
+  "end": 398,
+  "section": "模型化学方法",
+  "words": 2725,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0399-0403",
+  "start": 399,
+  "end": 403,
+  "section": "模型化学方法",
+  "words": 2702,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0404-0409",
+  "start": 404,
+  "end": 409,
+  "section": "模型化学方法",
+  "words": 2597,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0410-0415",
+  "start": 410,
+  "end": 415,
+  "section": "模型化学方法",
+  "words": 2877,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0416-0421",
+  "start": 416,
+  "end": 421,
+  "section": "模型化学方法",
+  "words": 2854,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0422-0428",
+  "start": 422,
+  "end": 428,
+  "section": "模型化学方法",
+  "words": 2838,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0429-0435",
+  "start": 429,
+  "end": 435,
+  "section": "模型化学方法",
+  "words": 2899,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0436-0443",
+  "start": 436,
+  "end": 443,
+  "section": "模型化学方法",
+  "words": 2810,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0444-0450",
+  "start": 444,
+  "end": 450,
+  "section": "模型化学方法",
+  "words": 2890,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0451-0458",
+  "start": 451,
+  "end": 458,
+  "section": "模型化学方法",
+  "words": 2907,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0459-0464",
+  "start": 459,
+  "end": 464,
+  "section": "模型化学方法",
+  "words": 2797,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0465-0472",
+  "start": 465,
+  "end": 472,
+  "section": "模型化学方法",
+  "words": 2431,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0473-0477",
+  "start": 473,
+  "end": 477,
+  "section": "模型化学方法",
+  "words": 2693,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0478-0483",
+  "start": 478,
+  "end": 483,
+  "section": "模型化学方法",
+  "words": 2954,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0484-0489",
+  "start": 484,
+  "end": 489,
+  "section": "模型化学方法",
+  "words": 2665,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0490-0495",
+  "start": 490,
+  "end": 495,
+  "section": "模型化学方法",
+  "words": 2632,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0496-0503",
+  "start": 496,
+  "end": 503,
+  "section": "模型化学方法",
+  "words": 2726,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0504-0511",
+  "start": 504,
+  "end": 511,
+  "section": "模型化学方法",
+  "words": 2265,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0512-0519",
+  "start": 512,
+  "end": 519,
+  "section": "模型化学方法",
+  "words": 2291,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0520-0527",
+  "start": 520,
+  "end": 527,
+  "section": "模型化学方法",
+  "words": 2270,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0528-0535",
+  "start": 528,
+  "end": 535,
+  "section": "模型化学方法",
+  "words": 2907,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0536-0543",
+  "start": 536,
+  "end": 543,
+  "section": "模型化学方法",
+  "words": 2917,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0544-0551",
+  "start": 544,
+  "end": 551,
+  "section": "模型化学方法",
+  "words": 2444,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0552-0559",
+  "start": 552,
+  "end": 559,
+  "section": "模型化学方法",
+  "words": 2428,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0560-0566",
+  "start": 560,
+  "end": 566,
+  "section": "模型化学方法",
+  "words": 2811,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0567-0574",
+  "start": 567,
+  "end": 574,
+  "section": "模型化学方法",
+  "words": 2185,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0575-0581",
+  "start": 575,
+  "end": 581,
+  "section": "模型化学方法",
+  "words": 2917,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0582-0588",
+  "start": 582,
+  "end": 588,
+  "section": "模型化学方法",
+  "words": 2900,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0589-0596",
+  "start": 589,
+  "end": 596,
+  "section": "模型化学方法",
+  "words": 2978,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0597-0604",
+  "start": 597,
+  "end": 604,
+  "section": "模型化学方法",
+  "words": 2780,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0605-0612",
+  "start": 605,
+  "end": 612,
+  "section": "模型化学方法",
+  "words": 2259,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0613-0617",
+  "start": 613,
+  "end": 617,
+  "section": "模型化学方法",
+  "words": 2414,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0618-0623",
+  "start": 618,
+  "end": 623,
+  "section": "模型化学方法",
+  "words": 2519,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0624-0631",
+  "start": 624,
+  "end": 631,
+  "section": "模型化学方法",
+  "words": 2961,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0632-0639",
+  "start": 632,
+  "end": 639,
+  "section": "模型化学方法",
+  "words": 2478,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0640-0647",
+  "start": 640,
+  "end": 647,
+  "section": "模型化学方法",
+  "words": 2930,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0648-0655",
+  "start": 648,
+  "end": 655,
+  "section": "模型化学方法",
+  "words": 2907,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0656-0663",
+  "start": 656,
+  "end": 663,
+  "section": "模型化学方法",
+  "words": 2434,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0664-0670",
+  "start": 664,
+  "end": 670,
+  "section": "模型化学方法",
+  "words": 2842,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0671-0676",
+  "start": 671,
+  "end": 676,
+  "section": "模型化学方法",
+  "words": 2989,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0677-0683",
+  "start": 677,
+  "end": 683,
+  "section": "模型化学方法",
+  "words": 2846,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0684-0691",
+  "start": 684,
+  "end": 691,
+  "section": "模型化学方法",
+  "words": 2919,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0692-0697",
+  "start": 692,
+  "end": 697,
+  "section": "模型化学方法",
+  "words": 2932,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0698-0705",
+  "start": 698,
+  "end": 705,
+  "section": "模型化学方法",
+  "words": 2904,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0706-0712",
+  "start": 706,
+  "end": 712,
+  "section": "模型化学方法",
+  "words": 2923,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0713-0716",
+  "start": 713,
+  "end": 716,
+  "section": "模型化学方法",
+  "words": 1320,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0717-0722",
+  "start": 717,
+  "end": 722,
+  "section": "结构与反应性",
+  "words": 2989,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0723-0729",
+  "start": 723,
+  "end": 729,
+  "section": "结构与反应性",
+  "words": 2946,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0730-0737",
+  "start": 730,
+  "end": 737,
+  "section": "结构与反应性",
+  "words": 2574,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0738-0743",
+  "start": 738,
+  "end": 743,
+  "section": "结构与反应性",
+  "words": 2756,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0744-0750",
+  "start": 744,
+  "end": 750,
+  "section": "结构与反应性",
+  "words": 2666,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0751-0755",
+  "start": 751,
+  "end": 755,
+  "section": "结构与反应性",
+  "words": 2742,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0756-0759",
+  "start": 756,
+  "end": 759,
+  "section": "结构与反应性",
+  "words": 2424,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0760-0763",
+  "start": 760,
+  "end": 763,
+  "section": "结构与反应性",
+  "words": 2998,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0764-0770",
+  "start": 764,
+  "end": 770,
+  "section": "结构与反应性",
+  "words": 2906,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0771-0778",
+  "start": 771,
+  "end": 778,
+  "section": "结构与反应性",
+  "words": 2979,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0779-0785",
+  "start": 779,
+  "end": 785,
+  "section": "结构与反应性",
+  "words": 2676,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0786-0790",
+  "start": 786,
+  "end": 790,
+  "section": "结构与反应性",
+  "words": 2466,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0791-0797",
+  "start": 791,
+  "end": 797,
+  "section": "结构与反应性",
+  "words": 2889,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0798-0805",
+  "start": 798,
+  "end": 805,
+  "section": "结构与反应性",
+  "words": 2894,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0806-0813",
+  "start": 806,
+  "end": 813,
+  "section": "结构与反应性",
+  "words": 2461,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0814-0820",
+  "start": 814,
+  "end": 820,
+  "section": "结构与反应性",
+  "words": 2801,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0821-0828",
+  "start": 821,
+  "end": 828,
+  "section": "结构与反应性",
+  "words": 2754,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0829-0836",
+  "start": 829,
+  "end": 836,
+  "section": "结构与反应性",
+  "words": 2083,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0837-0844",
+  "start": 837,
+  "end": 844,
+  "section": "结构与反应性",
+  "words": 2785,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0845-0846",
+  "start": 845,
+  "end": 846,
+  "section": "结构与反应性",
+  "words": 142,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0847-0854",
+  "start": 847,
+  "end": 854,
+  "section": "光谱与性质",
+  "words": 2775,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0855-0862",
+  "start": 855,
+  "end": 862,
+  "section": "光谱与性质",
+  "words": 2761,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0863-0869",
+  "start": 863,
+  "end": 869,
+  "section": "光谱与性质",
+  "words": 2772,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0870-0877",
+  "start": 870,
+  "end": 877,
+  "section": "光谱与性质",
+  "words": 2970,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0878-0885",
+  "start": 878,
+  "end": 885,
+  "section": "光谱与性质",
+  "words": 2658,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0886-0893",
+  "start": 886,
+  "end": 893,
+  "section": "光谱与性质",
+  "words": 2754,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0894-0901",
+  "start": 894,
+  "end": 901,
+  "section": "光谱与性质",
+  "words": 2310,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0902-0908",
+  "start": 902,
+  "end": 908,
+  "section": "光谱与性质",
+  "words": 2638,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0909-0916",
+  "start": 909,
+  "end": 916,
+  "section": "光谱与性质",
+  "words": 2844,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0917-0923",
+  "start": 917,
+  "end": 923,
+  "section": "光谱与性质",
+  "words": 2866,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0924-0931",
+  "start": 924,
+  "end": 931,
+  "section": "光谱与性质",
+  "words": 1772,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0932-0936",
+  "start": 932,
+  "end": 936,
+  "section": "光谱与性质",
+  "words": 2751,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0937-0940",
+  "start": 937,
+  "end": 940,
+  "section": "光谱与性质",
+  "words": 2805,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0941-0946",
+  "start": 941,
+  "end": 946,
+  "section": "光谱与性质",
+  "words": 2830,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0947-0954",
+  "start": 947,
+  "end": 954,
+  "section": "光谱与性质",
+  "words": 2598,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0955-0962",
+  "start": 955,
+  "end": 962,
+  "section": "光谱与性质",
+  "words": 2655,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0963-0968",
+  "start": 963,
+  "end": 968,
+  "section": "光谱与性质",
+  "words": 2747,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0969-0975",
+  "start": 969,
+  "end": 975,
+  "section": "光谱与性质",
+  "words": 2806,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0976-0982",
+  "start": 976,
+  "end": 982,
+  "section": "光谱与性质",
+  "words": 2965,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0983-0990",
+  "start": 983,
+  "end": 990,
+  "section": "光谱与性质",
+  "words": 2129,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p0991-0996",
+  "start": 991,
+  "end": 996,
+  "section": "光谱与性质",
+  "words": 2662,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p0997-1002",
+  "start": 997,
+  "end": 1002,
+  "section": "光谱与性质",
+  "words": 2744,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1003-1010",
+  "start": 1003,
+  "end": 1010,
+  "section": "光谱与性质",
+  "words": 2868,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1011-1018",
+  "start": 1011,
+  "end": 1018,
+  "section": "光谱与性质",
+  "words": 2918,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1019-1025",
+  "start": 1019,
+  "end": 1025,
+  "section": "光谱与性质",
+  "words": 2328,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1026-1029",
+  "start": 1026,
+  "end": 1029,
+  "section": "光谱与性质",
+  "words": 2517,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1030-1034",
+  "start": 1030,
+  "end": 1034,
+  "section": "光谱与性质",
+  "words": 2806,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1035-1042",
+  "start": 1035,
+  "end": 1042,
+  "section": "光谱与性质",
+  "words": 2848,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1043-1048",
+  "start": 1043,
+  "end": 1048,
+  "section": "光谱与性质",
+  "words": 2653,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1049-1056",
+  "start": 1049,
+  "end": 1056,
+  "section": "光谱与性质",
+  "words": 2858,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1057-1064",
+  "start": 1057,
+  "end": 1064,
+  "section": "光谱与性质",
+  "words": 2059,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1065-1072",
+  "start": 1065,
+  "end": 1072,
+  "section": "光谱与性质",
+  "words": 2110,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1073-1080",
+  "start": 1073,
+  "end": 1080,
+  "section": "光谱与性质",
+  "words": 1810,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1081-1088",
+  "start": 1081,
+  "end": 1088,
+  "section": "光谱与性质",
+  "words": 2345,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1089-1096",
+  "start": 1089,
+  "end": 1096,
+  "section": "光谱与性质",
+  "words": 2569,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1097-1104",
+  "start": 1097,
+  "end": 1104,
+  "section": "光谱与性质",
+  "words": 2384,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1105-1112",
+  "start": 1105,
+  "end": 1112,
+  "section": "光谱与性质",
+  "words": 2382,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1113-1120",
+  "start": 1113,
+  "end": 1120,
+  "section": "光谱与性质",
+  "words": 1551,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1121-1128",
+  "start": 1121,
+  "end": 1128,
+  "section": "光谱与性质",
+  "words": 2164,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1129-1136",
+  "start": 1129,
+  "end": 1136,
+  "section": "光谱与性质",
+  "words": 2337,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1137-1144",
+  "start": 1137,
+  "end": 1144,
+  "section": "光谱与性质",
+  "words": 2485,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1145-1152",
+  "start": 1145,
+  "end": 1152,
+  "section": "光谱与性质",
+  "words": 2338,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1153-1159",
+  "start": 1153,
+  "end": 1159,
+  "section": "光谱与性质",
+  "words": 2582,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1160-1167",
+  "start": 1160,
+  "end": 1167,
+  "section": "光谱与性质",
+  "words": 2783,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1168-1173",
+  "start": 1168,
+  "end": 1173,
+  "section": "光谱与性质",
+  "words": 2701,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1174-1180",
+  "start": 1174,
+  "end": 1180,
+  "section": "光谱与性质",
+  "words": 2993,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1181-1187",
+  "start": 1181,
+  "end": 1187,
+  "section": "光谱与性质",
+  "words": 2989,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1188-1192",
+  "start": 1188,
+  "end": 1192,
+  "section": "光谱与性质",
+  "words": 2932,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1193-1199",
+  "start": 1193,
+  "end": 1199,
+  "section": "光谱与性质",
+  "words": 2765,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1200-1205",
+  "start": 1200,
+  "end": 1205,
+  "section": "光谱与性质",
+  "words": 2962,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1206-1211",
+  "start": 1206,
+  "end": 1211,
+  "section": "光谱与性质",
+  "words": 2831,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1212-1219",
+  "start": 1212,
+  "end": 1219,
+  "section": "光谱与性质",
+  "words": 2287,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1220-1227",
+  "start": 1220,
+  "end": 1227,
+  "section": "光谱与性质",
+  "words": 2992,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1228-1234",
+  "start": 1228,
+  "end": 1234,
+  "section": "光谱与性质",
+  "words": 2699,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1235-1241",
+  "start": 1235,
+  "end": 1241,
+  "section": "光谱与性质",
+  "words": 2987,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1242-1247",
+  "start": 1242,
+  "end": 1247,
+  "section": "光谱与性质",
+  "words": 2527,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1248-1252",
+  "start": 1248,
+  "end": 1252,
+  "section": "光谱与性质",
+  "words": 2663,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1253-1259",
+  "start": 1253,
+  "end": 1259,
+  "section": "光谱与性质",
+  "words": 2857,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1260-1266",
+  "start": 1260,
+  "end": 1266,
+  "section": "光谱与性质",
+  "words": 2968,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1267-1273",
+  "start": 1267,
+  "end": 1273,
+  "section": "光谱与性质",
+  "words": 2692,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1274-1281",
+  "start": 1274,
+  "end": 1281,
+  "section": "光谱与性质",
+  "words": 2854,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1282-1288",
+  "start": 1282,
+  "end": 1288,
+  "section": "光谱与性质",
+  "words": 2821,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1289-1296",
+  "start": 1289,
+  "end": 1296,
+  "section": "光谱与性质",
+  "words": 2968,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1297-1304",
+  "start": 1297,
+  "end": 1304,
+  "section": "光谱与性质",
+  "words": 2768,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1305-1312",
+  "start": 1305,
+  "end": 1312,
+  "section": "光谱与性质",
+  "words": 2829,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1313-1319",
+  "start": 1313,
+  "end": 1319,
+  "section": "光谱与性质",
+  "words": 2799,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1320-1326",
+  "start": 1320,
+  "end": 1326,
+  "section": "光谱与性质",
+  "words": 2801,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1327-1332",
+  "start": 1327,
+  "end": 1332,
+  "section": "光谱与性质",
+  "words": 1110,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1333-1340",
+  "start": 1333,
+  "end": 1340,
+  "section": "多尺度模拟",
+  "words": 2913,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1341-1347",
+  "start": 1341,
+  "end": 1347,
+  "section": "多尺度模拟",
+  "words": 2815,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1348-1354",
+  "start": 1348,
+  "end": 1354,
+  "section": "多尺度模拟",
+  "words": 2940,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1355-1360",
+  "start": 1355,
+  "end": 1360,
+  "section": "多尺度模拟",
+  "words": 2822,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1361-1366",
+  "start": 1361,
+  "end": 1366,
+  "section": "多尺度模拟",
+  "words": 2067,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1367-1371",
+  "start": 1367,
+  "end": 1371,
+  "section": "分子动力学",
+  "words": 2421,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1372-1375",
+  "start": 1372,
+  "end": 1375,
+  "section": "分子动力学",
+  "words": 2854,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1376-1379",
+  "start": 1376,
+  "end": 1379,
+  "section": "分子动力学",
+  "words": 2929,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1380-1383",
+  "start": 1380,
+  "end": 1383,
+  "section": "分子动力学",
+  "words": 2989,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1384-1387",
+  "start": 1384,
+  "end": 1387,
+  "section": "分子动力学",
+  "words": 2558,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1388-1391",
+  "start": 1388,
+  "end": 1391,
+  "section": "分子动力学",
+  "words": 2614,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1392-1394",
+  "start": 1392,
+  "end": 1394,
+  "section": "分子动力学",
+  "words": 1331,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1395-1402",
+  "start": 1395,
+  "end": 1402,
+  "section": "工作流与自动化",
+  "words": 2810,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1403-1410",
+  "start": 1403,
+  "end": 1410,
+  "section": "工作流与自动化",
+  "words": 1556,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1411-1418",
+  "start": 1411,
+  "end": 1418,
+  "section": "工作流与自动化",
+  "words": 1871,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1419-1426",
+  "start": 1419,
+  "end": 1426,
+  "section": "工作流与自动化",
+  "words": 1765,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1427-1434",
+  "start": 1427,
+  "end": 1434,
+  "section": "工作流与自动化",
+  "words": 1743,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1435-1442",
+  "start": 1435,
+  "end": 1442,
+  "section": "工作流与自动化",
+  "words": 2110,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1443-1450",
+  "start": 1443,
+  "end": 1450,
+  "section": "工作流与自动化",
+  "words": 2514,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1451-1458",
+  "start": 1451,
+  "end": 1458,
+  "section": "工作流与自动化",
+  "words": 1828,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1459-1466",
+  "start": 1459,
+  "end": 1466,
+  "section": "工作流与自动化",
+  "words": 2217,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1467-1474",
+  "start": 1467,
+  "end": 1474,
+  "section": "工作流与自动化",
+  "words": 2610,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1475-1480",
+  "start": 1475,
+  "end": 1480,
+  "section": "工作流与自动化",
+  "words": 2673,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1481-1488",
+  "start": 1481,
+  "end": 1488,
+  "section": "工作流与自动化",
+  "words": 2373,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1489-1496",
+  "start": 1489,
+  "end": 1496,
+  "section": "工作流与自动化",
+  "words": 2129,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1497-1504",
+  "start": 1497,
+  "end": 1504,
+  "section": "工作流与自动化",
+  "words": 1961,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1505-1512",
+  "start": 1505,
+  "end": 1512,
+  "section": "工作流与自动化",
+  "words": 1595,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1513-1514",
+  "start": 1513,
+  "end": 1514,
+  "section": "工作流与自动化",
+  "words": 59,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1515-1521",
+  "start": 1515,
+  "end": 1521,
+  "section": "实用程序与可视化",
+  "words": 2752,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1522-1528",
+  "start": 1522,
+  "end": 1528,
+  "section": "实用程序与可视化",
+  "words": 2662,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1529-1535",
+  "start": 1529,
+  "end": 1535,
+  "section": "实用程序与可视化",
+  "words": 2466,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1536-1543",
+  "start": 1536,
+  "end": 1543,
+  "section": "实用程序与可视化",
+  "words": 2855,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1544-1551",
+  "start": 1544,
+  "end": 1551,
+  "section": "实用程序与可视化",
+  "words": 2250,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1552-1558",
+  "start": 1552,
+  "end": 1558,
+  "section": "实用程序与可视化",
+  "words": 2868,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1559-1566",
+  "start": 1559,
+  "end": 1566,
+  "section": "实用程序与可视化",
+  "words": 1826,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1567-1574",
+  "start": 1567,
+  "end": 1574,
+  "section": "实用程序与可视化",
+  "words": 2447,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1575-1582",
+  "start": 1575,
+  "end": 1582,
+  "section": "实用程序与可视化",
+  "words": 1768,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1583-1590",
+  "start": 1583,
+  "end": 1590,
+  "section": "实用程序与可视化",
+  "words": 1729,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1591-1598",
+  "start": 1591,
+  "end": 1598,
+  "section": "实用程序与可视化",
+  "words": 2399,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1599-1606",
+  "start": 1599,
+  "end": 1606,
+  "section": "实用程序与可视化",
+  "words": 1903,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1607-1614",
+  "start": 1607,
+  "end": 1614,
+  "section": "实用程序与可视化",
+  "words": 2040,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1615-1622",
+  "start": 1615,
+  "end": 1622,
+  "section": "实用程序与可视化",
+  "words": 2289,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1623-1630",
+  "start": 1623,
+  "end": 1630,
+  "section": "实用程序与可视化",
+  "words": 1807,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1631-1636",
+  "start": 1631,
+  "end": 1636,
+  "section": "实用程序与可视化",
+  "words": 2521,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1637-1644",
+  "start": 1637,
+  "end": 1644,
+  "section": "实用程序与可视化",
+  "words": 2723,
+  "translator": "GPT-6.2 Astra xhigh"
+ },
+ {
+  "id": "p1645-1652",
+  "start": 1645,
+  "end": 1652,
+  "section": "实用程序与可视化",
+  "words": 2139,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1653-1660",
+  "start": 1653,
+  "end": 1660,
+  "section": "实用程序与可视化",
+  "words": 1752,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1661-1668",
+  "start": 1661,
+  "end": 1668,
+  "section": "实用程序与可视化",
+  "words": 1525,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1669-1676",
+  "start": 1669,
+  "end": 1676,
+  "section": "实用程序与可视化",
+  "words": 2388,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1677-1684",
+  "start": 1677,
+  "end": 1684,
+  "section": "实用程序与可视化",
+  "words": 2099,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1685-1692",
+  "start": 1685,
+  "end": 1692,
+  "section": "实用程序与可视化",
+  "words": 2185,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1693-1700",
+  "start": 1693,
+  "end": 1700,
+  "section": "实用程序与可视化",
+  "words": 2463,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1701-1708",
+  "start": 1701,
+  "end": 1708,
+  "section": "实用程序与可视化",
+  "words": 2337,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1709-1716",
+  "start": 1709,
+  "end": 1716,
+  "section": "实用程序与可视化",
+  "words": 2375,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1717-1724",
+  "start": 1717,
+  "end": 1724,
+  "section": "实用程序与可视化",
+  "words": 1967,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1725-1728",
+  "start": 1725,
+  "end": 1728,
+  "section": "实用程序与可视化",
+  "words": 1027,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1729-1733",
+  "start": 1729,
+  "end": 1733,
+  "section": "ORCA 程序架构",
+  "words": 2633,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1734-1734",
+  "start": 1734,
+  "end": 1734,
+  "section": "ORCA 程序架构",
+  "words": 522,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1735-1742",
+  "start": 1735,
+  "end": 1742,
+  "section": "详细更新记录",
+  "words": 2563,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1743-1746",
+  "start": 1743,
+  "end": 1746,
+  "section": "详细更新记录",
+  "words": 959,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1747-1751",
+  "start": 1747,
+  "end": 1751,
+  "section": "ORCA 相关出版物",
+  "words": 2528,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1752-1756",
+  "start": 1752,
+  "end": 1756,
+  "section": "ORCA 相关出版物",
+  "words": 2779,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1757-1761",
+  "start": 1757,
+  "end": 1761,
+  "section": "ORCA 相关出版物",
+  "words": 2857,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1762-1766",
+  "start": 1762,
+  "end": 1766,
+  "section": "ORCA 相关出版物",
+  "words": 2687,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1767-1771",
+  "start": 1767,
+  "end": 1771,
+  "section": "ORCA 相关出版物",
+  "words": 2513,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1772-1776",
+  "start": 1772,
+  "end": 1776,
+  "section": "ORCA 相关出版物",
+  "words": 2917,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1777-1780",
+  "start": 1777,
+  "end": 1780,
+  "section": "ORCA 相关出版物",
+  "words": 2628,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1781-1784",
+  "start": 1781,
+  "end": 1784,
+  "section": "ORCA 相关出版物",
+  "words": 1849,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1785-1790",
+  "start": 1785,
+  "end": 1790,
+  "section": "缩略语表",
+  "words": 594,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1791-1795",
+  "start": 1791,
+  "end": 1795,
+  "section": "参考文献",
+  "words": 2900,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1796-1800",
+  "start": 1796,
+  "end": 1800,
+  "section": "参考文献",
+  "words": 2812,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1801-1805",
+  "start": 1801,
+  "end": 1805,
+  "section": "参考文献",
+  "words": 2802,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1806-1810",
+  "start": 1806,
+  "end": 1810,
+  "section": "参考文献",
+  "words": 2879,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1811-1815",
+  "start": 1811,
+  "end": 1815,
+  "section": "参考文献",
+  "words": 2821,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1816-1820",
+  "start": 1816,
+  "end": 1820,
+  "section": "参考文献",
+  "words": 2828,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1821-1825",
+  "start": 1821,
+  "end": 1825,
+  "section": "参考文献",
+  "words": 2767,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1826-1830",
+  "start": 1826,
+  "end": 1830,
+  "section": "参考文献",
+  "words": 2909,
+  "translator": "Gemini 4 Neon medium"
+ },
+ {
+  "id": "p1831-1834",
+  "start": 1831,
+  "end": 1834,
+  "section": "参考文献",
+  "words": 2262,
+  "translator": "Gemini 4 Neon medium"
+ }
+]

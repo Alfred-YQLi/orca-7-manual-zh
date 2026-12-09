@@ -1,0 +1,11 @@
+._*
+.DS_Store
+__pycache__/
+*.pyc
+/en/
+/site/
+/ORCA-7.0.0-zh.md
+/ORCA-7.0.0-en.md
+/work/*
+!/work/chunks.json
+!/work/translator-map.json
